@@ -1,0 +1,5 @@
+"files.exclude": {
+  "**/.streamlit": true,
+  "**/.venv": true,
+  "**/__pycache__": true
+}
