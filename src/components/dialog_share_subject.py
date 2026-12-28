@@ -3,7 +3,7 @@ import streamlit as st
 import segno
 import io
 
-
+app_domain = "https://rollcall-smart-attendance-system-vzvu6eixtdwvq5getjwmgh.streamlit.app/"
 @st.dialog("Share Class Link")
 def share_subject_dialog(subject_name, subject_code):
     app_domain = "snapclass-main.streamlit.app"
